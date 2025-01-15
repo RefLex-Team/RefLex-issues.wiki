@@ -2,7 +2,7 @@ Welcome to the RefLex-issues wiki!
 
 <b>Programme RefLex Technique Cantal 15-18 janvier 2025</b>
 
-Jeudi matin : 
+<b>Jeudi matin : </b>
 
 Tous : 
 - pow wow tutos, lesquels, pour qui
@@ -13,7 +13,7 @@ Puis :
 - réinjection reflexes (Seb)
 - conception tutos (Guillaume & Jeanne)
 
-**Vendredi, faire aussi **
+<b>Vendredi, faire aussi </b>
 
 - ratio gain perte évolution versions 
 - Planification 2025
