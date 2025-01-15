@@ -1,8 +1,8 @@
 Welcome to the RefLex-issues wiki!
 
-**Programme RefLex Technique Cantal 15-18 janvier 2025**
+<b>Programme RefLex Technique Cantal 15-18 janvier 2025</b>
 
-**Jeudi matin : **
+Jeudi matin : 
 
 Tous : 
 - pow wow tutos, lesquels, pour qui
