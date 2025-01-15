@@ -6,6 +6,7 @@ Jeudi matin :
 Tous : 
 - pow wow tutos, lesquels, pour qui
 - correction plastiques de prise en main
+
 Puis : 
 - CLLD Uyen-To (plus Seb éventuellement)
 - réinjection reflexes (Seb)
