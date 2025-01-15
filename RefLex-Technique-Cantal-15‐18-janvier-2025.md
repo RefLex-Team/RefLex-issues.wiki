@@ -3,6 +3,7 @@ Welcome to the RefLex-issues wiki!
 Programme RefLex Technique Cantal 15-18 janvier 2025
 
 Jeudi matin : 
+
 Tous : 
 - pow wow tutos, lesquels, pour qui
 - correction plastiques de prise en main
