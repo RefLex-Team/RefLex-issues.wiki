@@ -4,20 +4,24 @@ Welcome to the RefLex-issues wiki!
 
 <b>Jeudi matin : </b>
 
-Tous : 
+Tous - <b>à reprendre</b> : 
 - pow wow tutos, lesquels, pour qui
 - correction plastiques de prise en main
 
 Puis : 
-- CLLD Uyen-To (plus Seb éventuellement)
-- réinjection reflexes (Seb)
-- conception tutos (Guillaume & Jeanne)
+- CLLD Uyen-To (plus Seb éventuellement) - réglé à peu près au moins
+- réinjection reflexes (Seb) - réglé à peu près au moins
+- conception tutos (Guillaume & Jeanne) - à reprendre
 
 <b>Vendredi, faire aussi </b>
 
-- ratio gain perte évolution versions 
+- ratio gain perte évolution versions : 
+> demander à humanum une adresse reflex.clld.huma-num.fr
+
 - Planification 2025
-- point données 
+> workshop Lyon autour du 20 mai 2025
+> reprise rencontres avec les membres des projets
+- point données - à peu près bouclé
 
 Récap thématique : 
 
