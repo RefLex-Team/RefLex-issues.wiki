@@ -10,6 +10,8 @@ Tous - <b>à reprendre</b> :
 
 Puis : 
 - CLLD Uyen-To (plus Seb éventuellement) - réglé à peu près au moins
+> Récupérer toutes les sources à insérer
+> Mise en production à gérer - et là c'est un peu l'inconnue
 - réinjection reflexes (Seb) - réglé à peu près au moins
 - conception tutos (Guillaume & Jeanne) - à reprendre
 > Faire déjà pour mercredi un petit premier essai à partir des overview de l'introduction de l'aide qu'avait fait Marion C (Jeanne)
