@@ -16,11 +16,10 @@ Puis :
 <b>Vendredi, faire aussi </b>
 
 - ratio gain perte évolution versions : 
-> demander à humanum une adresse reflex.clld.huma-num.fr
-
+> au passage, déjà, demander à humanum une adresse reflex.clld.huma-num.fr (Seb)
 - Planification 2025
 > workshop Lyon autour du 20 mai 2025
-> reprise rencontres avec les membres des projets
+> reprise rencontres avec les membres des projets - surtout que Seb aura mis au point les passerelles avec LingPy pour les cognats
 - point données - à peu près bouclé
 
 Récap thématique : 
