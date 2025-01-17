@@ -12,6 +12,7 @@ Puis :
 - CLLD Uyen-To (plus Seb éventuellement) - réglé à peu près au moins
 - réinjection reflexes (Seb) - réglé à peu près au moins
 - conception tutos (Guillaume & Jeanne) - à reprendre
+> Faire déjà pour mercredi un petit premier essai à partir des overview de l'introduction de l'aide qu'avait fait Marion C (Jeanne)
 
 <b>Vendredi, faire aussi </b>
 
